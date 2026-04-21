@@ -278,26 +278,6 @@ export default function Home() {
             viewport={{ once: true, margin: "-100px" }}
           >
             <motion.div className="contact-cards">
-              {contactDetails.map(({ icon: Icon, label, value }, index) => (
-                <motion.article
-                  key={label}
-                  className="panel contact-card"
-                  initial={{ opacity: 0, x: -30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                  viewport={{ once: true, margin: "-100px" }}
-                  whileHover={{ x: 8 }}
-                >
-                  <div className="panel-icon">
-                    <Icon />
-                  </div>
-                  <div>
-                    <h3>{label}</h3>
-                    <p>{value}</p>
-                  </div>
-                </motion.article>
-              ))}
-
               <motion.div
                 className="social-row"
                 initial={{ opacity: 0, y: 20 }}
@@ -314,7 +294,7 @@ export default function Home() {
                   <FiMail />
                 </motion.a>
                 <motion.a
-                  href="https://github.com"
+                  href="https://github.com/davidapye"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="GitHub"
@@ -324,7 +304,7 @@ export default function Home() {
                   <FiGithub />
                 </motion.a>
                 <motion.a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/david-pye-070b79123/"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
