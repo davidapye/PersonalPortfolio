@@ -47,6 +47,8 @@ export const skillGroups = [
       "REST APIs",
       "MongoDB / SQL",
       "Git, CI, Agile delivery",
+      "Firebase",
+      "AWS"
     ],
   },
 ];
@@ -156,11 +158,18 @@ export const projects = [
     links: [],
   },
   {
-    title: " 3D printed Smart Chess Board",
+    title: "3D printed Smart Chess Board",
     description:
       "Built a smart chess board that lights up to show legal moves when a piece is lifted, using an Arduino, C++, 3D Printing, and LED lights to create an interactive physical chess experience.",
     tags: ["3D Printing","C/C++", "AI", "Arduino"],
     links: [],
+  },
+  {
+    title: "Pye's Bakery Website",
+    description:
+      "Built an online storefront bakery website with AWS and Node.js",
+    tags: ["AWS", "Node.js", "EC2", "S3", "RDS"],
+    links: [{ label: "Pye's Bakery", href: "http://54.158.203.204:8080" }],
   },
 ];
 
