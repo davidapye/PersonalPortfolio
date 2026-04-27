@@ -64,7 +64,7 @@ export const experience = [
       "Developed AI-powered Autopilot capabilities in Pega Robot Studio that reduced manual automation-building time and helped customers save 3+ hours per day.",
       "Delivered features across the Robot Studio desktop application and Web Extension Installer, improving automation workflow reliability and usability.",
       "Integrated 10+ applications and environments, including Chrome, Electron, Citrix, and legacy text emulators, expanding compatibility for enterprise customers.",
-      "Contributed to internal agentic engineering initiatives that helped developers complete stories and issues faster.",
+      "Built an internal agentic engineering dashboard with MCP server integration using Github Copilot CLI to streamline development and testing of AI-powered features. Allowing developers to complete user stories and issues faster.",
       "Owned feature design and implementation from requirements through release, partnering with product, QA, and engineering teams to deliver customer-facing enhancements.",
       "Performed code reviews and helped maintain engineering quality across shared codebases."
     ],
