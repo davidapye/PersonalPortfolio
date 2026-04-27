@@ -470,9 +470,9 @@ function handleBackClick() {
 
 function render() {
   const app = document.getElementById('app')
-  
+
   let pageContent = ''
-  
+
   if (currentPage === 'dashboard') {
     pageContent = renderDashboard()
   } else if (currentPage === 'settings') {
@@ -480,6 +480,8 @@ function render() {
   } else if (currentPage === 'detail') {
     pageContent = renderDetail()
   }
+
+  document.body.classList.toggle('modal-open', currentPage === 'detail')
   
   app.innerHTML = `
     <div class="app-container">
