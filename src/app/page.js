@@ -162,6 +162,13 @@ export default function Home() {
                 whileHover={{ x: 8 }}
               >
                 <div className="timeline-meta">
+                  {item.logo && (
+                    <img
+                      className="timeline-logo"
+                      src={item.logo}
+                      alt={`${item.company} logo`}
+                    />
+                  )}
                   <span>{item.period}</span>
                 </div>
                 <div className="timeline-body">

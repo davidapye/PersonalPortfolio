@@ -58,6 +58,7 @@ export const experience = [
     company: "Pegasystems",
     role: "Software Engineer",
     period: "June 2017 - May 2026",
+    logo: "/PegaLogo.png",
     summary:
       "Built and shipped enterprise automation features in C#/.NET and TypeScript for robotic process automation workflows used by customers across 10+ industries.",
     bullets: [
@@ -73,6 +74,7 @@ export const experience = [
     company: "ADP",
     role: "Software Engineer Intern",
     period: "May 2019 - August 2019",
+    logo: "/ADP-logo.jpg",
     summary:
       "Built a proof of concept for a next-generation messaging platform using React, Java, Spring Boot, REST APIs, and MongoDB to support multichannel customer notifications.",
     bullets: [
@@ -82,6 +84,7 @@ export const experience = [
     company: "Pegasystems",
     role: "Software Engineer Intern",
     period: "December 2017 - May 2019, August 2019 - May 2020",
+    logo: "/PegaLogo.png",
     summary:
       "Contributed across installer tooling, browser-adjacent workflows, and legacy platform support while building strong engineering fundamentals.",
     bullets: [
@@ -94,6 +97,7 @@ export const experience = [
     company: "Shaw Industries",
     role: "Software Engineer Co-op",
     period: "January 2017 - April 2017, August 2017 - December 2017",
+    logo: "/shaw logo.png",
     summary:
       "Worked under the Collabortive Innovation Manufacturing team (CIM), owning work across web apps, embedded projects, and experimental systems.",
     bullets: [
@@ -106,6 +110,7 @@ export const experience = [
     company: "Pegasystems",
     role: "Technical Support Intern",
     period: "June 2017 - August 2017",
+    logo: "/PegaLogo.png",
     summary:
       "Provided technical support for enterprise customers around the world using Pega Robot Studio, gaining early exposure to customer needs and software troubleshooting in a production environment.",
       bullets: [],
@@ -114,6 +119,7 @@ export const experience = [
     company: "Shaw Industries",
     role: "Software Engineer Co-op",
     period: "January 2017 - April 2017",
+    logo: "/shaw logo.png",
     summary:
       "Worked under the Business Intelligence team, analyzing data in R and SQL.",
     bullets: [
@@ -125,6 +131,7 @@ export const experience = [
     company: "Atlanta's Mobile Computer Service",
     role: "IT Technician",
     period: "May 2015 - January 2017",
+    logo: "/AMCS_LOGO.jpg",
     summary:
       "Traveled to client sites to troubleshoot and repair hardware and software issues, showing strong customer service skills and technical problem-solving early in career.",
     bullets: [
