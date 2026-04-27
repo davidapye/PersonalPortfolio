@@ -151,6 +151,13 @@ export const projects = [
     links: [{ label: "PyeLightStudios.com", href: "https://www.pyelightstudios.com" }],
   },
   {
+    title: "Hercules — Agentic Engineering Dashboard",
+    description:
+      "A kanban-style dashboard mockup for an agentic engineering workflow: backlog, in-progress, and review columns with per-card detail views showing agent timelines, branch info, and notes. Built as a zero-dependency vanilla JS SPA so it can drop straight into a portfolio.",
+    tags: ["Vanilla JS", "HTML/CSS", "SPA", "Agentic AI"],
+    links: [{ label: "Open Dashboard", href: "/hercules/index.html" }],
+  },
+  {
     title: "Machine Learning Plant Identifier Mobile App",
     description:
       "Built a machine learning plant identification mobile app as part of university coursework, using a custom-trained model and Swift UI to identify plant species from a live camera view.",
