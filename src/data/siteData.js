@@ -88,7 +88,7 @@ export const experience = [
     summary:
       "Contributed across installer tooling, browser-adjacent workflows, and legacy platform support while building strong engineering fundamentals.",
     bullets: [
-      "Added features to the Web Extension Installer using C# an TypeScript.",
+      "Added features to the Web Extension Installer using C# and TypeScript.",
       "Created translators for Flash/Flex using ActionScript and FlashDevelop.",
       "Worked in a production engineering environment with source control, command-line tooling, and sprint-based development.",
     ],
