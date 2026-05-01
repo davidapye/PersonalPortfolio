@@ -56,18 +56,44 @@ export const skillGroups = [
 export const experience = [
   {
     company: "Pegasystems",
-    role: "Software Engineer",
-    period: "June 2017 - May 2026",
+    role: "Software Engineer II",
+    period: "April 2023 - May 2026",
     logo: "/PegaLogo.png",
     summary:
-      "Built and shipped enterprise automation features in C#/.NET and TypeScript for robotic process automation workflows used by customers across 10+ industries.",
+      "Built and shipped enterprise automation features in C#/.NET and TypeScript for robotic process automation workflows used by customers across 10+ business sectors. Owned feature design and implementation throughout the whole SDLC from requirements through release, partnering with product, QA, and engineering teams to deliver customer-facing enhancements. Performed code reviews and helped maintain engineering quality across shared codebases.",
     bullets: [
-      "Developed AI-powered Autopilot capabilities in Pega Robot Studio that reduced manual automation-building time and helped customers save 3+ hours per day.",
-      "Delivered features across the Robot Studio desktop application and Web Extension Installer, improving automation workflow reliability and usability.",
-      "Integrated 10+ applications and environments, including Chrome, Electron, Citrix, and legacy text emulators, expanding compatibility for enterprise customers.",
-      "Built an internal agentic engineering dashboard with MCP server integration using Github Copilot CLI to streamline development and testing of AI-powered features. Allowing developers to complete user stories and issues faster.",
-      "Owned feature design and implementation from requirements through release, partnering with product, QA, and engineering teams to deliver customer-facing enhancements.",
-      "Performed code reviews and helped maintain engineering quality across shared codebases."
+      "Developed AI-powered Autopilot capability in robotics automation application that reduced manual automation-building time and reduced customer workload by 20%.",
+      "Extended AI-powered Autopilot to support legacy text emulators, enabling AI-assisted robotic automation for decades-old terminal-based systems still used in enterprise environments.",
+      "Delivered features across the robotics automation desktop application and Web Extension Installer, improving automation workflow reliability and usability.",
+      "Integrated third-party applications and environments, including browsers, Electron, Citrix, CEF, legacy text emulators, Flash, and Java, expanding automation compatibility for enterprise customers.",
+      "Independently led the design and development of an internal agentic engineering dashboard with MCP server integration, prompt engineering, and GitHub Copilot CLI to accelerate development, testing, and delivery of AI-powered features.",
+      "Owned the HTML Events feature from prototype to production, collaborating with the Product Manager and UI team to enable users to trigger specific events before and after control actions during automation.",
+      "Worked collaboratively with engineering teammates to design and deliver browser multi-profile support for Chrome and Edge, enabling automations to run across multiple user profiles.",
+    ],
+  },
+  {
+    company: "Pegasystems",
+    role: "Associate Software Engineer",
+    period: "May 2020 - April 2023",
+    logo: "/PegaLogo.png",
+    summary:
+      "Contributed to robotic automation tooling and developer experience improvements as part of the Pega Robot Studio engineering team.",
+    bullets: [
+      "Developed a local Citrix simulation tool, enabling developers to test and debug robotic automation applications without depending on live Citrix infrastructure.",
+      "Created matching eye icon indicating that a control was matched to a target in our robotic automation application, giving users a clear understanding that a control was able to be used for automation.",
+    ],
+  },
+  {
+    company: "Pegasystems",
+    role: "Software Engineer Intern",
+    period: "June 2017 - May 2020",
+    logo: "/PegaLogo.png",
+    summary:
+      "Contributed across installer tooling and legacy platform support while building strong engineering fundamentals in a production environment.",
+    bullets: [
+      "Added features to Web Extension Installer using C# and TypeScript that made it easier for users to determine how an installation may have failed and allowed users to install specific builds.",
+      "Created translators for Flash/Flex using ActionScript and FlashDevelop.",
+      "Worked in a production engineering environment with source control, command-line tooling, and sprint-based development.",
     ],
   },
   {
@@ -76,68 +102,32 @@ export const experience = [
     period: "May 2019 - August 2019",
     logo: "/ADP-logo.jpg",
     summary:
-      "Built a proof of concept for a next-generation messaging platform using React, Java, Spring Boot, REST APIs, and MongoDB to support multichannel customer notifications.",
-    bullets: [
-      "Full-stack ownership of a messaging host prototype, including frontend development, backend API design, and database modeling."    ],
-  },
-  {
-    company: "Pegasystems",
-    role: "Software Engineer Intern",
-    period: "December 2017 - May 2019, August 2019 - May 2020",
-    logo: "/PegaLogo.png",
-    summary:
-      "Contributed across installer tooling, browser-adjacent workflows, and legacy platform support while building strong engineering fundamentals.",
-    bullets: [
-      "Added features to the Web Extension Installer using C# and TypeScript.",
-      "Created translators for Flash/Flex using ActionScript and FlashDevelop.",
-      "Worked in a production engineering environment with source control, command-line tooling, and sprint-based development.",
-    ],
+      "Built a proof of concept for a next-generation messaging platform using React, Java, microservices, Spring Boot, REST APIs, and MongoDB to support multichannel customer notifications.",
+    bullets: [],
   },
   {
     company: "Shaw Industries",
-    role: "Software Engineer Co-op",
-    period: "January 2017 - April 2017, August 2017 - December 2017",
+    role: "Software Engineer Intern",
+    period: "August 2017 - December 2017",
     logo: "/shaw logo.png",
     summary:
-      "Worked under the Collabortive Innovation Manufacturing team (CIM), owning work across web apps, embedded projects, and experimental systems.",
+      "Plant 54 | Collaborative Innovation Manufacturing — owned work across web apps, embedded projects, and experimental systems.",
     bullets: [
-      "Built a dependency tracking website with TypeScript, Aurelia, HTML/CSS, and SQL.",
-      "Created a facial recognition lock with Python and Raspberry Pi.",
-      "Led fellow co-ops during LED process improvements using C/C++ and Arduino."
+      "Developed a dependency-tracking website using HTML, CSS, TypeScript, and Aurelia.",
+      "Created Facial Recognition Lock using Python and Raspberry Pi.",
+      "Worked on and led other co-ops during the LED improvement process using C/C++ and Arduino.",
     ],
   },
   {
-    company: "Pegasystems",
-    role: "Technical Support Intern",
-    period: "June 2017 - August 2017",
-    logo: "/PegaLogo.png",
-    summary:
-      "Provided technical support for enterprise customers around the world using Pega Robot Studio, gaining early exposure to customer needs and software troubleshooting in a production environment.",
-      bullets: [],
-  },
-  {
     company: "Shaw Industries",
-    role: "Software Engineer Co-op",
+    role: "Software Engineer Intern",
     period: "January 2017 - April 2017",
     logo: "/shaw logo.png",
     summary:
-      "Worked under the Business Intelligence team, analyzing data in R and SQL.",
+      "Plant IS | Business Intelligence — analyzed data and built reporting tools for the call center.",
     bullets: [
       "Created QlikView app for Call Center to take in data, and analyzed data in R.",
-      "Visual Studios and Teradata to show data tables using C#."
-    ],
-  },
-  {
-    company: "Atlanta's Mobile Computer Service",
-    role: "IT Technician",
-    period: "May 2015 - January 2017",
-    logo: "/AMCS_LOGO.jpg",
-    summary:
-      "Traveled to client sites to troubleshoot and repair hardware and software issues, showing strong customer service skills and technical problem-solving early in career.",
-    bullets: [
-      "Programmed company website using HTML/CSS and JavaScript.",
-      "Started online Ebay business selling refurbished electronics, handling all aspects of the business including repair, customer service, and logistics.",
-      "Repaired and supported windows machines, printers, servers, and networks for residential and business customers, often under time-sensitive conditions."
+      "Used Visual Studio, C#, and Teradata to build data table views for business intelligence reporting.",
     ],
   },
 ];
